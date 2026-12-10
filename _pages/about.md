@@ -37,4 +37,4 @@ visitors:
 
 I’m Lucas Chan, an MPhil student at [HKUST](https://hkust.edu.hk), working under the guidance of Professor [Yangqiu Song](https://www.cse.ust.hk/~yqsong/). My research spans representation learning and AI Agent. I hold a Bachelor’s degree with double major in [Computer Science](https://cse.hkust.edu.hk) & [Electronic Engineering](https://ece.hkust.edu.hk) (First Class Honours) from HKUST.
 
-I have been working as a Quantitative Research Intern at [Alpha Sherpa Capital](https://www.alphasherpacapital.com/), where my work focuses on ML-based alpha mining and AI Agent applications. I previously worked as an AI research Intern at [Amber Group](https://www.ambergroup.io) with LLM training and Multi-Agent System research. In my spare time, I also build some interesting projects. View my [GitHub](https://github.com/lucaswychan) to explore those gripping projects.
+I previously worked as an AI research Intern at [Amber Group](https://www.ambergroup.io) with LLM training and Multi-Agent System research. In my spare time, I also build some interesting projects. View my [GitHub](https://github.com/lucaswychan) to explore those gripping projects.

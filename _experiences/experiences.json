@@ -1,17 +1,6 @@
 [
   {
     "position": "Quantitative Research Intern",
-    "company": "Alpha Sherpa Capital",
-    "duration": "Sep 2026 - Present",
-    "descriptions": [
-      "Built a text-based scraper and classification pipeline to generate trading signals from broker reports.",
-      "Integrated Jev text classification into the trading system for signal generation, with user-reported 99% accuracy and sub-0.5-second latency.",
-      "Applied machine-learning meta-labeling to generated signals and developed an ML-based long/short strategy.",
-      "Maintained trading infrastructure on Microsoft Azure with Celery and Redis; deployed an MLX-optimized local model on a Mac mini using Ollama."
-    ]
-  },
-  {
-    "position": "Quantitative Research Intern",
     "company": "Tykhe Capital",
     "duration": "May 2026 - Jun 2026",
     "descriptions": [
